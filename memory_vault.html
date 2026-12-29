@@ -220,7 +220,7 @@
   <aside class="sidebar">
     <div class="sidebar-logo">
       <div class="sidebar-logo-title">The Warehouse</div>
-      <div class="sidebar-logo-sub">Hermes Command Center</div>
+      <div class="sidebar-logo-sub">Command Center</div>
     </div>
     <nav class="sidebar-nav">
       <div class="nav-section-label">Core Sectors</div>
@@ -236,8 +236,8 @@
       <a class="nav-item" href="scm_ops.html"><span class="nav-icon">⬡</span> SCM Operations<span class="nav-index">09</span></a>
     </nav>
     <div class="sidebar-footer">
-      <div class="sidebar-footer-text">HERMES AGENT <span>ONLINE</span></div>
-      <div class="sidebar-footer-text" style="margin-top:4px;">v0.15.2 · Railway</div>
+      <div class="sidebar-footer-text">AGENT <span>DEMO</span></div>
+      <div class="sidebar-footer-text" style="margin-top:4px;">sample build</div>
     </div>
   </aside>
 
@@ -247,7 +247,7 @@
       <div class="topbar-breadcrumb">WAREHOUSE / <span>MEMORY WORLD</span></div>
     </div>
     <div class="topbar-right">
-      <div class="status-pill"><div class="status-dot"></div>HERMES LIVE</div>
+      <div class="status-pill"><div class="status-dot"></div>DEMO</div>
       <div class="status-pill" id="mem-count-pill"><div class="status-dot warn"></div><span id="mem-count">0 memories</span></div>
       <div class="topbar-clock" id="topbar-clock">--:--:--</div>
     </div>
@@ -386,24 +386,24 @@ const CATS = {
 // ══════════════════════════════════════════════════════════
 let memories = [
   { id:1,  title:'Bottleneck Theory — The Goal',         cat:'Book',     date:'2024-01-12', imp:3, content:'Every system has one constraint. Optimize only the bottleneck. Everything else is noise. Goldratt changed how I think about operations forever.' },
-  { id:2,  title:'Poriborton — Recycled PP sourcing',    cat:'Project',  date:'2024-03-05', imp:3, content:'Explored Shanghai Resin Co. for industrial PP resin. Price range $2.30–2.80/unit. Need to cross-check with Chittagong local supply chain before committing.' },
+  { id:2,  title:'Project Alpha — Recycled PP sourcing',    cat:'Project',  date:'2024-03-05', imp:3, content:'Explored Shanghai Resin Co. for industrial PP resin. Price range $2.30–2.80/unit. Need to cross-check with local supply before committing.' },
   { id:3,  title:'Inception — the totem scene',          cat:'Movie',    date:'2023-11-20', imp:1, content:'The totem doesn\'t tell you if you\'re dreaming — it tells you if someone else\'s dream has rules. The point is subjective reality construction.' },
-  { id:4,  title:'Antifragile systems idea',             cat:'Idea',     date:'2024-02-18', imp:3, content:'Build Poriborton supply chain to benefit from disruption — dual source every critical input, hold 15% buffer inventory, use spot market volatility to buy dips.' },
-  { id:5,  title:'NSDA meeting — CS submission format',  cat:'Decision', date:'2024-04-02', imp:2, content:'Competency Standards document must follow exact BTEB template. Units of competency need element breakdown + performance criteria. Jamdani metrics due Q2.' },
+  { id:4,  title:'Antifragile systems idea',             cat:'Idea',     date:'2024-02-18', imp:3, content:'Build the Project Alpha supply chain to benefit from disruption — dual source every critical input, hold 15% buffer inventory, use spot market volatility to buy dips.' },
+  { id:5,  title:'Standards meeting — submission format',  cat:'Decision', date:'2024-04-02', imp:2, content:'Standards document must follow the exact template. Each unit needs an element breakdown and performance criteria. Draft metrics due Q2.' },
   { id:6,  title:'Nassim Taleb — skin in the game',      cat:'Book',     date:'2023-09-15', imp:2, content:'Never trust advice from someone who doesn\'t bear the consequences. Applies to every consultant, every vendor pitch, every government planner.' },
-  { id:7,  title:'Nabil — warm intro to Meghna Group',   cat:'Person',   date:'2024-03-28', imp:3, content:'Nabil connected me to Farhan Hossain at Meghna. CFO level. Needs full digital + SEO retainer. Proposal sent. Follow up weekly.' },
-  { id:8,  title:'Hermes Railway config webhook',        cat:'Project',  date:'2024-05-10', imp:2, content:'Railway deployment uses port 8080. Webhook token stored in ENV. Telegram bot ID linked. n8n workflow triggers Hermes every 6hr for digest.' },
+  { id:7,  title:'Warm intro to Meridian Group',   cat:'Person',   date:'2024-03-28', imp:3, content:'A mutual contact connected me to Alex Morgan at Meridian. CFO level. Needs full digital + SEO retainer. Proposal sent. Follow up weekly.' },
+  { id:8,  title:'Agent deployment notes',        cat:'Project',  date:'2024-05-10', imp:2, content:'Deployment config lives in environment variables, never in the repo. A scheduled workflow triggers the agent every 6hr for a digest.' },
   { id:9,  title:'Interstellar — Cooper station ending', cat:'Movie',    date:'2023-07-04', imp:1, content:'The 5th dimension isn\'t space — it\'s time experienced spatially. Cooper\'s love for Murph is the gravitational constant that closes the loop. Physics as metaphor.' },
-  { id:10, title:'Startup capital allocation idea',      cat:'Idea',     date:'2024-04-15', imp:2, content:'Allocate 25% of Poriborton Year 1 surplus into a micro-angel position in one Sylhet-based cleantech startup. Creates network leverage + optionality.' },
-  { id:11, title:'Dhaka Chamber event — City Group lead',cat:'Person',   date:'2024-03-10', imp:2, content:'Met Jakia Sultana at Sylhet chamber event. City Group BD. Interested in SEO + newsletter package. Budget small but door open. Follow up Q3.' },
+  { id:10, title:'Startup capital allocation idea',      cat:'Idea',     date:'2024-04-15', imp:2, content:'Allocate 25% of Year 1 surplus into a micro-angel position in one cleantech startup. Creates network leverage + optionality.' },
+  { id:11, title:'Chamber event — Crestview lead',cat:'Person',   date:'2024-03-10', imp:2, content:'Met Skyler Dean at a chamber of commerce event. Crestview Foods. Interested in SEO + newsletter package. Budget small but door open. Follow up Q3.' },
   { id:12, title:'Zero to One — last mover advantage',  cat:'Book',     date:'2023-12-01', imp:3, content:'Don\'t compete to be the best in an existing market. Create a new category. The last mover captures most value — proprietary tech, network effects, brand.' },
   { id:13, title:'Weird fact — octopus neurons',        cat:'Random',   date:'2024-01-30', imp:1, content:'Each octopus arm has autonomous neural clusters. The arm can make local decisions — taste, grip, navigate — without consulting the central brain.' },
-  { id:14, title:'DSE portfolio rebalance decision',     cat:'Decision', date:'2024-04-20', imp:3, content:'Moved 15% from BD equities to Sanchayapatra after DSE correction. Locked 11.28% guaranteed return. Revisit in 6 months if market recovers above 6800.' },
+  { id:14, title:'Portfolio rebalance decision',     cat:'Decision', date:'2024-04-20', imp:3, content:'Moved 15% from equities to fixed income after a market correction. Revisit in 6 months if the market recovers.' },
   { id:15, title:'The Wire — Omar Little philosophy',    cat:'Movie',    date:'2023-08-14', imp:1, content:'Omar plays by a code in a world without one. "A man\'s gotta have a code." The most moral character in the most immoral setting. Contrast as character design.' },
-  { id:16, title:'Jamdani weave density metric',        cat:'Project',  date:'2024-05-01', imp:2, content:'CS standard for Jamdani: thread count per inch (warp+weft), motif complexity score, loom type classification. Need artisan input for performance criteria baseline.' },
+  { id:16, title:'Weave density metric',        cat:'Project',  date:'2024-05-01', imp:2, content:'Standard for handloom fabric: thread count per inch (warp+weft), motif complexity score, loom type classification. Needs artisan input for the performance criteria baseline.' },
   { id:17, title:'Ray Dalio — pain + reflection loop',  cat:'Book',     date:'2024-02-05', imp:2, content:'Pain is the signal. Reflection converts it to progress. Without the loop, you just suffer. Systematize post-mortems for every failed deal and supplier negotiation.' },
-  { id:18, title:'n8n webhook multi-route architecture',cat:'Idea',     date:'2024-05-08', imp:3, content:'Route Telegram inputs through n8n: media → Memory World, commands → Hermes, reports → Warehouse dashboard. Single bot, three pipelines, zero manual sorting.' },
-  { id:19, title:'Walton sponsor scan — first result',  cat:'Project',  date:'2024-04-28', imp:1, content:'Competitor channel scan found Walton sponsoring 3 Dhaka-based YouTube channels under 50K subs. Indicates low-cost brand testing strategy. Opportunity to pitch alternative.' },
+  { id:18, title:'n8n webhook multi-route architecture',cat:'Idea',     date:'2024-05-08', imp:3, content:'Route chat inputs through a workflow tool: media → Memory World, commands → the agent, reports → the dashboard. Single bot, three pipelines, zero manual sorting.' },
+  { id:19, title:'Competitor sponsor scan — first result',  cat:'Project',  date:'2024-04-28', imp:1, content:'Competitor channel scan found Westbridge sponsoring 3 Dhaka-based YouTube channels under 50K subs. Indicates low-cost brand testing strategy. Opportunity to pitch alternative.' },
   { id:20, title:'Meaningful quote — Feynman',          cat:'Random',   date:'2023-10-22', imp:2, content:'"If you think you understand quantum mechanics, you don\'t understand quantum mechanics." Epistemic humility as a feature, not a bug.' },
 ];
 let memIdCounter = 30;

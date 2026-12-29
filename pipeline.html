@@ -279,7 +279,7 @@
   <aside class="sidebar">
     <div class="sidebar-logo">
       <div class="sidebar-logo-title">The Warehouse</div>
-      <div class="sidebar-logo-sub">Hermes Command Center</div>
+      <div class="sidebar-logo-sub">Command Center</div>
     </div>
     <nav class="sidebar-nav">
       <div class="nav-section-label">Core Sectors</div>
@@ -295,8 +295,8 @@
       <a class="nav-item" href="scm_ops.html"><span class="nav-icon">⬡</span> SCM Operations<span class="nav-index">09</span></a>
     </nav>
     <div class="sidebar-footer">
-      <div class="sidebar-footer-text">HERMES AGENT <span>ONLINE</span></div>
-      <div class="sidebar-footer-text" style="margin-top:4px;">v0.15.2 · Railway</div>
+      <div class="sidebar-footer-text">AGENT <span>DEMO</span></div>
+      <div class="sidebar-footer-text" style="margin-top:4px;">sample build</div>
     </div>
   </aside>
 
@@ -306,7 +306,7 @@
       <div class="topbar-breadcrumb">WAREHOUSE / <span>LEADS PIPELINE</span></div>
     </div>
     <div class="topbar-right">
-      <div class="status-pill"><div class="status-dot"></div>HERMES LIVE</div>
+      <div class="status-pill"><div class="status-dot"></div>DEMO</div>
       <div class="status-pill"><div class="status-dot warn"></div>MOCK DATA</div>
       <div class="topbar-clock" id="topbar-clock">--:--:--</div>
     </div>
@@ -418,18 +418,18 @@ const STAGES = [
 ];
 
 let leads = [
-  { id:1,  company:'Meghna Group',        contact:'Farhan Hossain',   email:'fhossain@meghnagroup.com',    phone:'+880 1711 001001', domain:'meghnagroup.com',    source:'Referral', value:850000,  sector:'Conglomerate',  stage:'proposal',   days:8,  status:'open',  notes:'SEO + web revamp. CFO intro via Nabil.' },
-  { id:2,  company:'Square Pharma',       contact:'Tasnim Akter',     email:'t.akter@squarepharma.bd',     phone:'+880 1811 002002', domain:'squarepharma.bd',    source:'LinkedIn', value:1200000, sector:'Pharma',        stage:'interested', days:4,  status:'open',  notes:'Full digital stack. Very warm response.' },
-  { id:3,  company:'BRAC Bank',           contact:'Rezaul Karim',     email:'rkarim@bracbank.com',         phone:'+880 1911 003003', domain:'bracbank.com',        source:'Referral', value:2400000, sector:'Banking',       stage:'nurturing',  days:21, status:'open',  notes:'Long sales cycle. Decision Q3.' },
-  { id:4,  company:'Shajahan Textiles',   contact:'Shajahan Mia',     email:'info@shajahantext.com',       phone:'+880 1611 004004', domain:'shajahantext.com',    source:'Walkin',   value:180000,  sector:'Textile',       stage:'prospect',   days:2,  status:'open',  notes:'Walk-in at Sylhet chamber event.' },
-  { id:5,  company:'ACI Limited',         contact:'Nadira Begum',     email:'nadira.b@aci.com.bd',         phone:'+880 1711 005005', domain:'aci.com.bd',          source:'Cold',     value:950000,  sector:'FMCG',          stage:'proposal',   days:12, status:'open',  notes:'Google Ads + analytics stack.' },
-  { id:6,  company:'Transcom Group',      contact:'Zubayer Rahman',   email:'z.rahman@transcom.com.bd',    phone:'+880 1811 006006', domain:'transcom.com.bd',     source:'LinkedIn', value:1800000, sector:'Conglomerate',  stage:'closed',     days:30, status:'won',   notes:'Full retainer signed. 12-month contract.' },
-  { id:7,  company:'Partex Group',        contact:'Anisul Islam',     email:'anisul@partexgroup.com',      phone:'+880 1911 007007', domain:'partexgroup.com',     source:'Referral', value:670000,  sector:'Manufacturing', stage:'interested', days:7,  status:'open',  notes:'Meta + Google. Strong interest.' },
-  { id:8,  company:'Runner Automobiles',  contact:'Kazi Mehedi',      email:'kmehedi@runner-bd.com',       phone:'+880 1611 008008', domain:'runner-bd.com',       source:'Web',      value:420000,  sector:'Automotive',    stage:'prospect',   days:1,  status:'open',  notes:'Web inquiry — ecommerce + SEO.' },
-  { id:9,  company:'Jamuna Group',        contact:'Sultana Razia',    email:'srazia@jamunagroup.com',      phone:'+880 1711 009009', domain:'jamunagroup.com',     source:'Cold',     value:3100000, sector:'Conglomerate',  stage:'closed',     days:45, status:'lost',  notes:'Lost to competitor. Pricing mismatch.' },
-  { id:10, company:'Pran-RFL Group',      contact:'Imran Hossain',    email:'imran.h@prangroup.com',       phone:'+880 1811 010010', domain:'prangroup.com',       source:'Referral', value:2200000, sector:'FMCG',          stage:'nurturing',  days:18, status:'open',  notes:'Board approval pending. Q2 target.' },
-  { id:11, company:'Walton Hi-Tech',      contact:'Mamunur Rashid',   email:'m.rashid@waltonbd.com',       phone:'+880 1911 011011', domain:'waltonbd.com',        source:'LinkedIn', value:1500000, sector:'Electronics',   stage:'prospect',   days:3,  status:'open',  notes:'Scouted via competitor sponsor scan.' },
-  { id:12, company:'City Group BD',       contact:'Jakia Sultana',    email:'jakia@citygroup.com.bd',      phone:'+880 1611 012012', domain:'citygroup.com.bd',    source:'Web',      value:580000,  sector:'Food & Bev',    stage:'proposal',   days:6,  status:'open',  notes:'SEO + newsletter. Responsive.' },
+  { id:1,  company:'Meridian Group',        contact:'Alex Morgan',   email:'alex.morgan@meridian-group.example',    phone:'+880 1700 000001', domain:'meridian-group.example',    source:'Referral', value:850000,  sector:'Conglomerate',  stage:'proposal',   days:8,  status:'open',  notes:'SEO + web revamp. CFO intro via a mutual contact.' },
+  { id:2,  company:'Sunrise Pharma',       contact:'Sam Rivera',     email:'sam.rivera@sunrisepharma.example',     phone:'+880 1700 000002', domain:'sunrisepharma.example',    source:'LinkedIn', value:1200000, sector:'Pharma',        stage:'interested', days:4,  status:'open',  notes:'Full digital stack. Very warm response.' },
+  { id:3,  company:'Harbor Bank',           contact:'Jordan Lee',     email:'jordan.lee@harborbank.example',         phone:'+880 1700 000003', domain:'harborbank.example',        source:'Referral', value:2400000, sector:'Banking',       stage:'nurturing',  days:21, status:'open',  notes:'Long sales cycle. Decision Q3.' },
+  { id:4,  company:'Riverside Textiles',   contact:'Taylor Quinn',     email:'taylor.quinn@riversidetextiles.example',       phone:'+880 1700 000004', domain:'riversidetextiles.example',    source:'Walkin',   value:180000,  sector:'Textile',       stage:'prospect',   days:2,  status:'open',  notes:'Walk-in at a chamber of commerce event.' },
+  { id:5,  company:'Apex Consumer Ltd',         contact:'Casey Brooks',     email:'casey.brooks@apexconsumer.example',         phone:'+880 1700 000005', domain:'apexconsumer.example',          source:'Cold',     value:950000,  sector:'FMCG',          stage:'proposal',   days:12, status:'open',  notes:'Google Ads + analytics stack.' },
+  { id:6,  company:'Trident Group',      contact:'Riley Stone',   email:'riley.stone@trident-group.example',    phone:'+880 1700 000006', domain:'trident-group.example',     source:'LinkedIn', value:1800000, sector:'Conglomerate',  stage:'closed',     days:30, status:'won',   notes:'Full retainer signed. 12-month contract.' },
+  { id:7,  company:'Pinewood Group',        contact:'Morgan Hale',     email:'morgan.hale@pinewoodgroup.example',      phone:'+880 1700 000007', domain:'pinewoodgroup.example',     source:'Referral', value:670000,  sector:'Manufacturing', stage:'interested', days:7,  status:'open',  notes:'Meta + Google. Strong interest.' },
+  { id:8,  company:'Roadrunner Motors',  contact:'Drew Carter',      email:'drew.carter@roadrunnermotors.example',       phone:'+880 1700 000008', domain:'roadrunnermotors.example',       source:'Web',      value:420000,  sector:'Automotive',    stage:'prospect',   days:1,  status:'open',  notes:'Web inquiry — ecommerce + SEO.' },
+  { id:9,  company:'Juniper Group',        contact:'Jamie Fox',    email:'jamie.fox@juniper-group.example',      phone:'+880 1700 000009', domain:'juniper-group.example',     source:'Cold',     value:3100000, sector:'Conglomerate',  stage:'closed',     days:45, status:'lost',  notes:'Lost to competitor. Pricing mismatch.' },
+  { id:10, company:'Prime Foods Group',      contact:'Avery Cole',    email:'avery.cole@primefoods.example',       phone:'+880 1700 000010', domain:'primefoods.example',       source:'Referral', value:2200000, sector:'FMCG',          stage:'nurturing',  days:18, status:'open',  notes:'Board approval pending. Q2 target.' },
+  { id:11, company:'Westbridge Electronics',      contact:'Parker Reed',   email:'parker.reed@westbridge.example',       phone:'+880 1700 000011', domain:'westbridge.example',        source:'LinkedIn', value:1500000, sector:'Electronics',   stage:'prospect',   days:3,  status:'open',  notes:'Scouted via competitor scan.' },
+  { id:12, company:'Crestview Foods',       contact:'Skyler Dean',    email:'skyler.dean@crestviewfoods.example',      phone:'+880 1700 000012', domain:'crestviewfoods.example',    source:'Web',      value:580000,  sector:'Food & Bev',    stage:'proposal',   days:6,  status:'open',  notes:'SEO + newsletter. Responsive.' },
 ];
 let leadIdCounter = 20;
 

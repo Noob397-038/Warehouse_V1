@@ -355,7 +355,7 @@
   <aside class="sidebar">
     <div class="sidebar-logo">
       <div class="sidebar-logo-title">The Warehouse</div>
-      <div class="sidebar-logo-sub">Hermes Command Center</div>
+      <div class="sidebar-logo-sub">Command Center</div>
     </div>
     <nav class="sidebar-nav">
       <div class="nav-section-label">Core Sectors</div>
@@ -371,8 +371,8 @@
       <a class="nav-item" href="scm_ops.html"><span class="nav-icon">⬡</span> SCM Operations<span class="nav-index">09</span></a>
     </nav>
     <div class="sidebar-footer">
-      <div class="sidebar-footer-text">HERMES AGENT <span>ONLINE</span></div>
-      <div class="sidebar-footer-text" style="margin-top:4px;">v0.15.2 · Railway</div>
+      <div class="sidebar-footer-text">AGENT <span>DEMO</span></div>
+      <div class="sidebar-footer-text" style="margin-top:4px;">sample build</div>
     </div>
   </aside>
 
@@ -382,7 +382,7 @@
       <div class="topbar-breadcrumb">WAREHOUSE / <span>CLIENT CRM</span></div>
     </div>
     <div class="topbar-right">
-      <div class="status-pill"><div class="status-dot"></div>HERMES LIVE</div>
+      <div class="status-pill"><div class="status-dot"></div>DEMO</div>
       <div class="status-pill"><div class="status-dot warn"></div>MOCK DATA</div>
       <div class="topbar-clock" id="topbar-clock">--:--:--</div>
     </div>
@@ -459,16 +459,16 @@
 const CLIENTS = [
   {
     id: 1,
-    name: 'Meghna Group', industry: 'Conglomerate', domain: 'meghnagroup.com',
-    contact: 'Farhan Hossain', email: 'fhossain@meghnagroup.com', phone: '+880 1711 001001',
+    name: 'Meridian Group', industry: 'Conglomerate', domain: 'meridian-group.example',
+    contact: 'Alex Morgan', email: 'alex.morgan@meridian-group.example', phone: '+880 1700 000001',
     color: '#00FFCC', textColor: '#0B1D17',
     retainer: 120000, status: 'active', health: 92,
     startDate: '2024-01-15', renewDate: '2025-01-15',
     seo: [
-      { keyword: 'meghna group bangladesh', target: 1, current: 1, vol: 8100 },
-      { keyword: 'edible oil manufacturer bd', target: 3, current: 5, vol: 3400 },
-      { keyword: 'fresh cement price bd', target: 2, current: 4, vol: 2900 },
-      { keyword: 'meghna industrial', target: 2, current: 3, vol: 1800 },
+      { keyword: 'meridian group', target: 1, current: 1, vol: 8100 },
+      { keyword: 'edible oil manufacturer', target: 3, current: 5, vol: 3400 },
+      { keyword: 'cement price', target: 2, current: 4, vol: 2900 },
+      { keyword: 'meridian industrial', target: 2, current: 3, vol: 1800 },
     ],
     ads: { meta: 45000, google: 62000, roas: 4.2 },
     projects: [
@@ -476,19 +476,19 @@ const CLIENTS = [
       { name: 'SEO Sprint Q2', status: 'active', progress: 80, deadline: 'Jun 30', assigned: 'SEO Lead' },
       { name: 'Brand Guidelines Update', status: 'complete', progress: 100, deadline: 'May 01', assigned: 'Design' },
     ],
-    notes: 'Key account. CFO relationship via Nabil. Board review Q3.',
+    notes: 'Key account. CFO relationship via a mutual contact. Board review Q3.',
   },
   {
     id: 2,
-    name: 'Square Pharma', industry: 'Pharmaceuticals', domain: 'squarepharma.bd',
-    contact: 'Tasnim Akter', email: 't.akter@squarepharma.bd', phone: '+880 1811 002002',
+    name: 'Sunrise Pharma', industry: 'Pharmaceuticals', domain: 'sunrisepharma.example',
+    contact: 'Sam Rivera', email: 'sam.rivera@sunrisepharma.example', phone: '+880 1700 000002',
     color: '#4CC9F0', textColor: '#071410',
     retainer: 95000, status: 'active', health: 87,
     startDate: '2024-03-01', renewDate: '2025-03-01',
     seo: [
-      { keyword: 'square pharmaceuticals bangladesh', target: 1, current: 1, vol: 12000 },
-      { keyword: 'medicine manufacturer bangladesh', target: 4, current: 6, vol: 4500 },
-      { keyword: 'square hospital dhaka', target: 2, current: 2, vol: 6700 },
+      { keyword: 'sunrise pharmaceuticals', target: 1, current: 1, vol: 12000 },
+      { keyword: 'medicine manufacturer', target: 4, current: 6, vol: 4500 },
+      { keyword: 'sunrise hospital', target: 2, current: 2, vol: 6700 },
     ],
     ads: { meta: 28000, google: 55000, roas: 3.8 },
     projects: [
@@ -499,16 +499,16 @@ const CLIENTS = [
   },
   {
     id: 3,
-    name: 'ACI Limited', industry: 'FMCG / Pharma', domain: 'aci.com.bd',
-    contact: 'Nadira Begum', email: 'nadira.b@aci.com.bd', phone: '+880 1711 005005',
+    name: 'Apex Consumer Ltd', industry: 'FMCG / Pharma', domain: 'apexconsumer.example',
+    contact: 'Casey Brooks', email: 'casey.brooks@apexconsumer.example', phone: '+880 1700 000005',
     color: '#FFD166', textColor: '#071410',
     retainer: 85000, status: 'active', health: 78,
     startDate: '2023-11-01', renewDate: '2024-11-01',
     seo: [
-      { keyword: 'aci limited bangladesh', target: 1, current: 1, vol: 9200 },
-      { keyword: 'aci pure flour price', target: 2, current: 3, vol: 5600 },
-      { keyword: 'aci fertilizer bd', target: 3, current: 7, vol: 2100 },
-      { keyword: 'savlon bangladesh', target: 1, current: 2, vol: 8800 },
+      { keyword: 'apex consumer ltd', target: 1, current: 1, vol: 9200 },
+      { keyword: 'apex flour price', target: 2, current: 3, vol: 5600 },
+      { keyword: 'apex fertilizer', target: 3, current: 7, vol: 2100 },
+      { keyword: 'antiseptic cream', target: 1, current: 2, vol: 8800 },
     ],
     ads: { meta: 62000, google: 38000, roas: 3.1 },
     projects: [
@@ -520,16 +520,16 @@ const CLIENTS = [
   },
   {
     id: 4,
-    name: 'Walton Hi-Tech', industry: 'Electronics', domain: 'waltonbd.com',
-    contact: 'Mamunur Rashid', email: 'm.rashid@waltonbd.com', phone: '+880 1911 011011',
+    name: 'Westbridge Electronics', industry: 'Electronics', domain: 'westbridge.example',
+    contact: 'Parker Reed', email: 'parker.reed@westbridge.example', phone: '+880 1700 000011',
     color: '#FF4C4C', textColor: '#F4EFEA',
     retainer: 140000, status: 'active', health: 95,
     startDate: '2024-02-01', renewDate: '2025-02-01',
     seo: [
-      { keyword: 'walton fridge price bangladesh', target: 1, current: 1, vol: 22000 },
-      { keyword: 'walton tv price bd 2024', target: 1, current: 1, vol: 18000 },
-      { keyword: 'walton ac price bangladesh', target: 2, current: 2, vol: 15000 },
-      { keyword: 'buy walton laptop online', target: 3, current: 5, vol: 7400 },
+      { keyword: 'westbridge fridge price', target: 1, current: 1, vol: 22000 },
+      { keyword: 'westbridge tv price', target: 1, current: 1, vol: 18000 },
+      { keyword: 'westbridge ac price', target: 2, current: 2, vol: 15000 },
+      { keyword: 'buy westbridge laptop online', target: 3, current: 5, vol: 7400 },
     ],
     ads: { meta: 95000, google: 120000, roas: 5.6 },
     projects: [
@@ -541,15 +541,15 @@ const CLIENTS = [
   },
   {
     id: 5,
-    name: 'Partex Group', industry: 'Manufacturing', domain: 'partexgroup.com',
-    contact: 'Anisul Islam', email: 'anisul@partexgroup.com', phone: '+880 1911 007007',
+    name: 'Pinewood Group', industry: 'Manufacturing', domain: 'pinewoodgroup.example',
+    contact: 'Morgan Hale', email: 'morgan.hale@pinewoodgroup.example', phone: '+880 1700 000007',
     color: '#DA70D6', textColor: '#071410',
     retainer: 72000, status: 'active', health: 71,
     startDate: '2024-04-01', renewDate: '2025-04-01',
     seo: [
-      { keyword: 'partex furniture bangladesh', target: 2, current: 3, vol: 6800 },
-      { keyword: 'partex star group bd', target: 1, current: 2, vol: 4200 },
-      { keyword: 'mdf board price bangladesh', target: 4, current: 8, vol: 3100 },
+      { keyword: 'pinewood furniture', target: 2, current: 3, vol: 6800 },
+      { keyword: 'pinewood group', target: 1, current: 2, vol: 4200 },
+      { keyword: 'mdf board price', target: 4, current: 8, vol: 3100 },
     ],
     ads: { meta: 35000, google: 22000, roas: 2.7 },
     projects: [
@@ -560,16 +560,16 @@ const CLIENTS = [
   },
   {
     id: 6,
-    name: 'Pran-RFL Group', industry: 'FMCG', domain: 'prangroup.com',
-    contact: 'Imran Hossain', email: 'imran.h@prangroup.com', phone: '+880 1811 010010',
+    name: 'Prime Foods Group', industry: 'FMCG', domain: 'primefoods.example',
+    contact: 'Avery Cole', email: 'avery.cole@primefoods.example', phone: '+880 1700 000010',
     color: '#90EE90', textColor: '#071410',
     retainer: 110000, status: 'active', health: 83,
     startDate: '2023-09-01', renewDate: '2024-09-01',
     seo: [
-      { keyword: 'pran juice bangladesh', target: 1, current: 1, vol: 14000 },
-      { keyword: 'rfl products price bangladesh', target: 2, current: 3, vol: 9800 },
-      { keyword: 'pran food products bd', target: 1, current: 1, vol: 11200 },
-      { keyword: 'buy pran online bd', target: 3, current: 4, vol: 5500 },
+      { keyword: 'prime juice', target: 1, current: 1, vol: 14000 },
+      { keyword: 'prime products price', target: 2, current: 3, vol: 9800 },
+      { keyword: 'prime food products', target: 1, current: 1, vol: 11200 },
+      { keyword: 'buy prime online', target: 3, current: 4, vol: 5500 },
     ],
     ads: { meta: 75000, google: 48000, roas: 4.0 },
     projects: [
@@ -580,14 +580,14 @@ const CLIENTS = [
   },
   {
     id: 7,
-    name: 'City Group BD', industry: 'Food & Beverage', domain: 'citygroup.com.bd',
-    contact: 'Jakia Sultana', email: 'jakia@citygroup.com.bd', phone: '+880 1611 012012',
+    name: 'Crestview Foods', industry: 'Food & Beverage', domain: 'crestviewfoods.example',
+    contact: 'Skyler Dean', email: 'skyler.dean@crestviewfoods.example', phone: '+880 1700 000012',
     color: '#FF8C00', textColor: '#071410',
     retainer: 48000, status: 'expired', health: 60,
     startDate: '2023-01-01', renewDate: '2024-01-01',
     seo: [
-      { keyword: 'city group bangladesh', target: 2, current: 4, vol: 3200 },
-      { keyword: 'city alo edible oil price', target: 3, current: 6, vol: 4100 },
+      { keyword: 'crestview foods', target: 2, current: 4, vol: 3200 },
+      { keyword: 'crestview edible oil price', target: 3, current: 6, vol: 4100 },
     ],
     ads: { meta: 0, google: 0, roas: 0 },
     projects: [
@@ -597,20 +597,20 @@ const CLIENTS = [
   },
   {
     id: 8,
-    name: 'Transcom Group', industry: 'Conglomerate', domain: 'transcom.com.bd',
-    contact: 'Zubayer Rahman', email: 'z.rahman@transcom.com.bd', phone: '+880 1811 006006',
+    name: 'Trident Group', industry: 'Conglomerate', domain: 'trident-group.example',
+    contact: 'Riley Stone', email: 'riley.stone@trident-group.example', phone: '+880 1700 000006',
     color: '#7A9A8F', textColor: '#F4EFEA',
     retainer: 165000, status: 'expired', health: 55,
     startDate: '2022-06-01', renewDate: '2023-06-01',
     seo: [
-      { keyword: 'transcom group bangladesh', target: 1, current: 3, vol: 5600 },
-      { keyword: 'pepsi bangladesh distributor', target: 2, current: 5, vol: 7800 },
+      { keyword: 'trident group', target: 1, current: 3, vol: 5600 },
+      { keyword: 'soft drink distributor', target: 2, current: 5, vol: 7800 },
     ],
     ads: { meta: 0, google: 0, roas: 0 },
     projects: [
       { name: 'Brand Audit 2022', status: 'complete', progress: 100, deadline: 'Aug 2022', assigned: 'Strategy' },
     ],
-    notes: 'Large account. Lost to Dhaka agency. Reachable through Nabil contact.',
+    notes: 'Large account. Lost to a rival agency. Reachable through a mutual contact.',
   },
 ];
 

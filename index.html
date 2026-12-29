@@ -413,7 +413,7 @@
   <aside class="sidebar">
     <div class="sidebar-logo">
       <div class="sidebar-logo-title">The Warehouse</div>
-      <div class="sidebar-logo-sub">Hermes Command Center</div>
+      <div class="sidebar-logo-sub">Command Center</div>
     </div>
     <nav class="sidebar-nav">
       <div class="nav-section-label">Core Sectors</div>
@@ -429,8 +429,8 @@
       <a class="nav-item" href="scm_ops.html"><span class="nav-icon">⬡</span> SCM Operations<span class="nav-index">09</span></a>
     </nav>
     <div class="sidebar-footer">
-      <div class="sidebar-footer-text">HERMES AGENT <span>ONLINE</span></div>
-      <div class="sidebar-footer-text" style="margin-top:4px;">v0.15.2 · Railway</div>
+      <div class="sidebar-footer-text">AGENT <span>DEMO</span></div>
+      <div class="sidebar-footer-text" style="margin-top:4px;">sample build</div>
     </div>
   </aside>
 
@@ -440,7 +440,7 @@
       <div class="topbar-breadcrumb">WAREHOUSE / <span>HOME LAUNCHPAD</span></div>
     </div>
     <div class="topbar-right">
-      <div class="status-pill"><div class="status-dot"></div>HERMES LIVE</div>
+      <div class="status-pill"><div class="status-dot"></div>DEMO</div>
       <div class="status-pill"><div class="status-dot warn"></div>MOCK DATA</div>
       <div class="topbar-clock" id="topbar-clock">--:--:--</div>
     </div>
@@ -595,16 +595,16 @@ const CAL_COLORS = {
 const MOCK_EVENTS = {
   today: [
     { time: '07:30', end: '08:00', title: 'Morning review — Warehouse dashboard', type: 'focus' },
-    { time: '09:00', end: '10:00', title: 'Poriborton supplier call — Shanghai Resin', type: 'meeting' },
-    { time: '10:30', end: '11:30', title: 'CS Draft review — Jamdani metrics', type: 'work' },
+    { time: '09:00', end: '10:00', title: 'Supplier call — Shanghai Resin', type: 'meeting' },
+    { time: '10:30', end: '11:30', title: 'Standards draft review — weave metrics', type: 'work' },
     { time: '13:00', end: '14:00', title: 'Lunch / break', type: 'admin' },
-    { time: '14:30', end: '16:00', title: 'Hermes agent config — Railway webhook', type: 'focus' },
+    { time: '14:30', end: '16:00', title: 'Agent config review', type: 'focus' },
     { time: '16:30', end: '17:00', title: 'Client CRM update — 3 accounts', type: 'review' },
-    { time: '18:00', end: '18:30', title: 'EOD summary — Telegram digest', type: 'admin' },
+    { time: '18:00', end: '18:30', title: 'EOD summary — daily digest', type: 'admin' },
   ],
   tomorrow: [
-    { time: '08:00', end: '09:00', title: 'Weekly ops review — Poriborton KPIs', type: 'review' },
-    { time: '10:00', end: '11:00', title: 'CS submission prep — NSDA/BTEB format', type: 'work' },
+    { time: '08:00', end: '09:00', title: 'Weekly ops review — KPIs', type: 'review' },
+    { time: '10:00', end: '11:00', title: 'Standards submission prep', type: 'work' },
     { time: '12:00', end: '13:00', title: 'Investment portfolio rebalance check', type: 'focus' },
     { time: '15:00', end: '16:00', title: 'Social Intel content planning — 5 nodes', type: 'work' },
     { time: '17:00', end: '18:00', title: 'Team sync — payroll cycle check', type: 'meeting' },
@@ -808,8 +808,8 @@ function bookPrev() {
 // ══════════════════════════════════════════════════════════
 let tasks = [
   { id: 1, text: 'Push shell files to GitHub repo', priority: 'HIGH', done: false },
-  { id: 2, text: 'Review CS Jamdani draft metrics', priority: 'HIGH', done: false },
-  { id: 3, text: 'Check Railway Hermes agent logs', priority: 'MED', done: false },
+  { id: 2, text: 'Review standards draft metrics', priority: 'HIGH', done: false },
+  { id: 3, text: 'Check agent logs', priority: 'MED', done: false },
   { id: 4, text: 'Update supplier directory — add Chittagong contact', priority: 'MED', done: true },
   { id: 5, text: 'Read: Antifragile — Chapter 7', priority: 'LOW', done: false },
 ];
@@ -967,7 +967,7 @@ const NL_ITEMS = [
   { source: 'SUPPLY CHAIN DIVE', time: '08:15', tag: 'SCM', text: 'Red Sea disruptions push container spot rates +18% WoW. Shippers rerouting via Cape of Good Hope adding 10–14 transit days.', read: false },
   { source: 'FINIMIZE', time: '08:30', tag: 'MARKETS', text: 'Bangladesh garment export revenues hit $4.7B in Q1 — new EU sustainability disclosure rules may create compliance premium for certified factories.', read: false },
   { source: 'LENNY\'S NEWSLETTER', time: '09:00', tag: 'PRODUCT', text: 'The best product frameworks emerge from constraints, not abundance. Scarcity of resources forces clarity of priorities.', read: false },
-  { source: 'IMPORT/EXPORT GAZETTE', time: '09:18', tag: 'TRADE', text: 'Bangladesh NBR extends SRO duty waiver on recycled plastic raw material imports through December — significant for Poriborton input cost model.', read: false },
+  { source: 'IMPORT/EXPORT GAZETTE', time: '09:18', tag: 'TRADE', text: 'Bangladesh NBR extends SRO duty waiver on recycled plastic raw material imports through December — significant for the input cost model.', read: false },
   { source: 'EVERY', time: '10:05', tag: 'AI', text: 'Agentic AI systems moving from demos to production: companies running autonomous agents on Railway, Render, and Modal report 60–70% task completion rates on structured workflows.', read: false },
 ];
 

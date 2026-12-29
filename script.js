@@ -1,6 +1,6 @@
 /* ============================================================
    THE WAREHOUSE — MASTER SHARED SCRIPT
-   collectra-ops-commits/hermes-scm-agent
+   Static demo shell with sample data
    ============================================================ */
 
 'use strict';

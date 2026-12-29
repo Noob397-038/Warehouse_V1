@@ -470,7 +470,7 @@
   <aside class="sidebar">
     <div class="sidebar-logo">
       <div class="sidebar-logo-title">The Warehouse</div>
-      <div class="sidebar-logo-sub">Hermes Command Center</div>
+      <div class="sidebar-logo-sub">Command Center</div>
     </div>
     <nav class="sidebar-nav">
       <div class="nav-section-label">Core Sectors</div>
@@ -486,8 +486,8 @@
       <a class="nav-item" href="scm_ops.html"><span class="nav-icon">⬡</span> SCM Operations<span class="nav-index">09</span></a>
     </nav>
     <div class="sidebar-footer">
-      <div class="sidebar-footer-text">HERMES AGENT <span>ONLINE</span></div>
-      <div class="sidebar-footer-text" style="margin-top:4px;">v0.15.2 · Railway</div>
+      <div class="sidebar-footer-text">AGENT <span>DEMO</span></div>
+      <div class="sidebar-footer-text" style="margin-top:4px;">sample build</div>
     </div>
   </aside>
 
@@ -497,7 +497,7 @@
       <div class="topbar-breadcrumb">WAREHOUSE / <span>SCM OPERATIONS</span></div>
     </div>
     <div class="topbar-right">
-      <div class="status-pill"><div class="status-dot"></div>HERMES LIVE</div>
+      <div class="status-pill"><div class="status-dot"></div>DEMO</div>
       <div class="status-pill"><div class="status-dot warn"></div>MOCK DATA</div>
       <div class="topbar-clock" id="topbar-clock">--:--:--</div>
     </div>
@@ -1175,7 +1175,7 @@ const DRAFT_FORMS = {
   nego: {
     label: 'OUTPUT // NEGOTIATION EMAIL',
     fields: [
-      { id: 'nego-from', label: 'Your Name & Title', placeholder: 'Siam, SCM Manager' },
+      { id: 'nego-from', label: 'Your Name & Title', placeholder: 'Alex, SCM Manager' },
       { id: 'nego-to', label: 'Recipient Name', placeholder: 'Mr. Zhang, Sales Director' },
       { id: 'nego-product', label: 'Product', placeholder: 'PP Resin Grade X100' },
       { id: 'nego-offered', label: 'Their Quoted Price', placeholder: 'e.g. $2.80/kg FOB' },
@@ -1431,8 +1431,8 @@ function clearDoc() {
 // ══════════════════════════════════════════════════════════
 let suppliers = [
   { name: 'Shanghai Resin Co.', location: 'Shanghai, CN', product: 'Industrial PP Resin', contact: 'sales@shanghairesn.com', incoterm: 'FOB', rating: 3, status: 'negotiating', notes: 'Price range $2.30–2.80/unit. 3 quotes received.' },
-  { name: 'Dhaka Packaging Ltd.', location: 'Dhaka, BD', product: 'Corrugated Packaging', contact: '+880-1700-000000', incoterm: 'EXW', rating: 4, status: 'active', notes: '7-day lead time. Reliable.' },
-  { name: 'Chittagong Polymers', location: 'Chittagong, BD', product: 'Recycled HDPE Pellets', contact: 'ops@ctgpolymers.bd', incoterm: 'DAP', rating: 5, status: 'active', notes: 'Primary local recycler. ISO certified.' },
+  { name: 'Dhaka Packaging Ltd.', location: 'Dhaka, BD', product: 'Corrugated Packaging', contact: '+880 1700 000100', incoterm: 'EXW', rating: 4, status: 'active', notes: '7-day lead time. Reliable.' },
+  { name: 'Chittagong Polymers', location: 'Chittagong, BD', product: 'Recycled HDPE Pellets', contact: 'ops@ctgpolymers.example', incoterm: 'DAP', rating: 5, status: 'active', notes: 'Primary local recycler. ISO certified.' },
   { name: 'Guangzhou PlastiTech', location: 'Guangzhou, CN', product: 'LDPE Film Grade', contact: 'trade@gzplastitech.cn', incoterm: 'CIF', rating: 2, status: 'inactive', notes: 'Quality issues in last shipment. On hold.' },
   { name: 'Türkiye Kimya AS', location: 'Istanbul, TR', product: 'PET Resin Chips', contact: 'export@trkimya.com.tr', incoterm: 'CPT', rating: 4, status: 'active', notes: 'Good pricing. 21-day lead time.' },
 ];
